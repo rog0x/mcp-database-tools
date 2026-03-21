@@ -1,3 +1,5 @@
+[![MCP Server](https://glama.ai/mcp/servers/rog0x/mcp-database-tools/badges/score.svg)](https://glama.ai/mcp/servers/rog0x/mcp-database-tools)
+
 # mcp-database-tools
 
 MCP server providing SQL and database tools for AI agents. All analysis is performed on SQL text — no actual database connection required.
